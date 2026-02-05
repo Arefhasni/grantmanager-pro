@@ -1,0 +1,5 @@
+{
+  "name": "MMU Research Grant Management System",
+  "description": "A comprehensive Research Grant Management System with role-based workflows for Researchers, Reviewers, HoDs, and Admins.",
+  "requestFramePermissions": []
+}
